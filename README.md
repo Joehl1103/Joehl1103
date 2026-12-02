@@ -40,7 +40,7 @@ _These three projects are deployed on Vercel.com (FE) and Render.com (BE)._
 
 There is nothing beyond code. In my free time I enjoy learning more about code, I have recently been exploring as many languages as I can: Go, Lua, C++, Perl, Rust, Ruby, Elixir. What can I say? I just love the way that programming languages model problems.
 
-In all seriousness, though, outside of code you will find me either with my family, doing math, playing backgammon and eating.
+In all seriousness, though, outside of code you will find me either with my family, doing math, playing backgammon or eating.
 
 ## Connect
 
