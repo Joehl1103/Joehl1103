@@ -45,7 +45,7 @@ In all seriousness, though, outside of code you will find me either with my fami
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/jkhloomis/) | [X](https://x.com/JosephLoom30487) | jkhloomis@icloud.com  
-[Codewars](https://www.codewars.com/users/jkhloomis1103)
-[Substack](https://josephloomis.substack.com/)
+[Codewars](https://www.codewars.com/users/jkhloomis1103)  
+[Substack](https://josephloomis.substack.com/)  
 
 _Open to full-stack developer opportunities._
